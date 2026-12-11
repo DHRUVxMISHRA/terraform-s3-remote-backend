@@ -2,7 +2,7 @@ terraform {
 
 //s3 backend configration
       backend "s3" {
-    bucket = "tf-s3-backend-test"
+    bucket = "tf-s3-backend-test7"
     key    = "dev/terraform.tfstate" 
     region = "us-east-1"
     encrypt = true
