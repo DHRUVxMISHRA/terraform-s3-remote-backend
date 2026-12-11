@@ -12,3 +12,5 @@ crash.*.log
 
 # Terraform plan files
 *.tfplan
+
+.DS_Store
